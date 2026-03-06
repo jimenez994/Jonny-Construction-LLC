@@ -19,7 +19,10 @@ const projects = [
       'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80',
     ],
     type: 'Remodeling',
-    beforeAfter?: { before: string; after: string },
+    beforeAfter: {
+      before: 'https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=800&q=80',
+      after: 'https://images.unsplash.com/photo-1615873968403-89e068629265?w=800&q=80',
+    },
   },
   {
     id: 2,
